@@ -1,6 +1,8 @@
 # super-dumb-reddit-downloader
 Fuck you reddit!
 
+Edit: appearently yt-dlp supports downloading reddit videos too, dont use this tool just use yt-dlp lol.
+
 Downloads videos using ffmpeg.
 
 You need to have ffmpeg installed.
